@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="藍心虹 (Lan Xin-Hong) 多媒體視覺設計師個人作品集。專注於 3D 動態視覺、品牌識別系統、UI/UX 介面設計與數位沉浸感體驗。">
+  <title>個人作品集 | 藍心虹 多媒體視覺設計師</title>
+
+  <!-- Custom Stylesheet (100% Native Pure CSS, No External Framework or CDN) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Light Orbs & Dynamic Particle Canvas -->
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+  <div class="bg-orb bg-orb-3"></div>
+  <canvas id="ambientCanvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="navLogo">
+        <div class="logo-badge">LH</div>
+        <div class="logo-text">
+          <span class="logo-name">藍心虹</span>
+          <span class="logo-role">Multimedia Designer</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero" class="nav-link active">首頁</a></li>
+          <li><a href="#about" class="nav-link">關於我</a></li>
+          <li><a href="#works" class="nav-link">精選作品</a></li>
+          <li><a href="#skills" class="nav-link">專業技能</a></li>
+          <li><a href="#experience" class="nav-link">經歷歷程</a></li>
+          <li><a href="#contact" class="nav-cta-btn"><span>✦ 聯絡合作</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="切換導覽選單">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>開放自由接案 & 專案合作洽談</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="gradient-text">多媒體動畫系</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            我是 <strong>藍心虹 (Lan Xin-Hong)</strong>。融合２D動畫、３D建模與平面插畫，致力於將抽象思維淬鍊為具深度感染力的多媒體視覺體驗。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn-primary" id="heroExploreBtn">
+              <span>探索精選作品</span>
+              <span>→</span>
+            </a>
+            <a href="#contact" class="btn-secondary" id="heroContactBtn">
+              <span>✦ 啟動合作洽詢</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">視覺創作專案領域</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">精選數位設計成果</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">美感細節與熱忱追求</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrapper">
+          <div class="hero-visual-card">
+            <img src="./assets/images/hero.jpg" alt="藍心虹 多媒體視覺藝術 3D 概念圖" id="heroVisualImg">
+            
+            <div class="floating-glass-tag tag-top-right">
+              <div class="tag-icon tag-icon-purple">✦</div>
+              <div>
+                <small style="color: var(--text-muted); display: block; font-size: 0.72rem;">CORE FOCUS</small>
+                <span>3D & Motion Aesthetics</span>
+              </div>
+            </div>
+
+            <div class="floating-glass-tag tag-bottom-left">
+              <div class="tag-icon tag-icon-cyan">◈</div>
+              <div>
+                <small style="color: var(--text-muted); display: block; font-size: 0.72rem;">DESIGN PHILOSOPHY</small>
+                <span>數位科技 × 感官美學</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">ABOUT ME</span>
+          <h2>關於我</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card-main">
+            <div class="about-quote">
+              「設計不只是外在形式的堆砌，更是觸碰觀者心靈、引導思考的視覺語言。」
+            </div>
+            <div class="about-body">
+              <p>
+                <strong>個人設計理念：</strong>作為多媒體動畫系學生，我堅持「美感為基底，技術為載體」的創作原則。致力於將動畫與當代數位媒體相互融會，探索人與影像在數位時代下的深層互動。
+              </p>
+            </div>
+
+            <div class="about-skills-box" style="margin-top: 24px;">
+              <h3 style="font-size: 1.15rem; color: #fff; margin-bottom: 14px; font-weight: 700;">核心技能</h3>
+              <ul class="about-skills-list">
+                <li>3D 概念建模與材質光影渲染 (Blender 3D / Octane Render)</li>
+                <li>動態影像節奏設計與視覺特效合成 (After Effects / Premiere Pro)</li>
+                <li>品牌視覺識別 (CIS) 與數位平面編排 (Illustrator / Photoshop)</li>
+                <li>UI/UX 數位介面架構與微交互原型 (Figma / Design System)</li>
+                <li>多媒體跨媒介前端互動開發 (原生 HTML5 / CSS3 / JavaScript)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-features">
+            <div class="feature-box">
+              <span class="feature-icon">✨</span>
+              <h4>3D 動態美學</h4>
+              <p>精通三維建模、材質渲染、全息光影折射與動態影像合成。</p>
+            </div>
+            <div class="feature-box">
+              <span class="feature-icon">💎</span>
+              <h4>品牌視覺識別</h4>
+              <p>打造系統化 CIS 識別、當代字體編排、商務周邊與形象規劃。</p>
+            </div>
+            <div class="feature-box">
+              <span class="feature-icon">⚡</span>
+              <h4>UI/UX 互動介面</h4>
+              <p>專精深色模式美學、微交互動態反饋與直覺化資產儀表板設計。</p>
+            </div>
+            <div class="feature-box">
+              <span class="feature-icon">🔮</span>
+              <h4>多媒體跨域整合</h4>
+              <p>融會影音剪輯、特效後製、互動裝置與生成式視覺藝術實踐。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Section -->
+    <section class="projects-section" id="works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SELECTED WORKS</span>
+          <h2 class="section-title">精選設計作品展示</h2>
+          <p class="section-desc">點擊任一作品卡片可開啟高解析度專案詳情、設計構想與使用技術。</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="projects-filter-bar">
+          <button class="filter-btn active" data-filter="all">全部專案</button>
+          <button class="filter-btn" data-filter="motion">3D 動態視覺</button>
+          <button class="filter-btn" data-filter="branding">品牌識別設計</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX 介面設計</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Motion -->
+          <article class="project-card" data-category="motion" data-id="project1" id="cardProject1">
+            <div class="project-thumb">
+              <img src="./assets/images/motion.jpg" alt="NEURAL SYNAPSE 3D 動態視覺">
+              <span class="project-category-badge">3D & Motion</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">NEURAL SYNAPSE 神經交錯</h3>
+              <p class="project-description">以三維液態結晶棱鏡與全息霓虹折射，塑造具未來感的意識資訊流動空間，呈現未來科技的視覺張力。</p>
+              <div class="project-tags">
+                <span class="tech-tag">Blender 3D</span>
+                <span class="tech-tag">Octane Render</span>
+                <span class="tech-tag">After Effects</span>
+              </div>
+              <div class="project-card-footer">
+                <span class="view-project-link">查看專案詳情 <span>→</span></span>
+                <small style="color: var(--text-muted);">2026</small>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Branding -->
+          <article class="project-card" data-category="branding" data-id="project2" id="cardProject2">
+            <div class="project-thumb">
+              <img src="./assets/images/branding.jpg" alt="AURORA TECHNOLOGIES 品牌識別">
+              <span class="project-category-badge">Brand Identity</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">AURORA TECH 極光智能</h3>
+              <p class="project-description">前瞻科技實驗室整體視覺識別系統，採用暗色霧面質感與電漿光譜符號，淬鍊極致專業的品牌格調。</p>
+              <div class="project-tags">
+                <span class="tech-tag">Illustrator</span>
+                <span class="tech-tag">Photoshop</span>
+                <span class="tech-tag">CIS Design</span>
+              </div>
+              <div class="project-card-footer">
+                <span class="view-project-link">查看專案詳情 <span>→</span></span>
+                <small style="color: var(--text-muted);">2026</small>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: UI/UX -->
+          <article class="project-card" data-category="uiux" data-id="project3" id="cardProject3">
+            <div class="project-thumb">
+              <img src="./assets/images/uiux.jpg" alt="AURA FINANCE UI/UX 設計">
+              <span class="project-category-badge">UI/UX Interaction</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">AURA FINANCE 智能財務</h3>
+              <p class="project-description">次世代暗色系資產管理 App，精緻毛玻璃層次搭配發光數據圖表，打造直覺順暢的個人金融體驗。</p>
+              <div class="project-tags">
+                <span class="tech-tag">Figma</span>
+                <span class="tech-tag">Design System</span>
+                <span class="tech-tag">Micro-interaction</span>
+              </div>
+              <div class="project-card-footer">
+                <span class="view-project-link">查看專案詳情 <span>→</span></span>
+                <small style="color: var(--text-muted);">2025</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SKILLS & TOOLS</span>
+          <h2 class="section-title">核心專長與專業工具庫</h2>
+          <p class="section-desc">結合藝術感性與數位工程軟體，具備從概念草圖到高階渲染後製的全流程執行力。</p>
+        </div>
+
+        <div class="skills-container">
+          <!-- Skill Progress Bars -->
+          <div class="skills-column">
+            <h3><span>⚡</span> 設計專業範疇掌握度</h3>
+            <div class="skill-bar-group">
+              <div class="skill-bar-item">
+                <div class="skill-info">
+                  <span class="skill-name">3D 概念建模與材質渲染 (3D & Lighting)</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="width: 95%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-info">
+                  <span class="skill-name">動態影像設計與後期合成 (Motion Graphics)</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="width: 92%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-info">
+                  <span class="skill-name">品牌識別與平面編排 (Brand Identity & Typography)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX 介面設計與原型製作 (UI/UX Prototyping)</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-info">
+                  <span class="skill-name">數位跨媒介前端整合 (HTML5 / CSS3 / JS)</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Software Stack Cards -->
+          <div class="skills-column">
+            <h3><span>🛠️</span> 常用專業創作工具</h3>
+            <div class="software-grid">
+              <div class="software-card">
+                <div class="software-badge-icon sw-ae">Ae</div>
+                <div class="software-meta">
+                  <h5>After Effects</h5>
+                  <span>動態影像 / 特效合成</span>
+                </div>
+              </div>
+
+              <div class="software-card">
+                <div class="software-badge-icon sw-blender">3D</div>
+                <div class="software-meta">
+                  <h5>Blender 3D</h5>
+                  <span>建模 / 材質 / 燈光渲染</span>
+                </div>
+              </div>
+
+              <div class="software-card">
+                <div class="software-badge-icon sw-figma">Fg</div>
+                <div class="software-meta">
+                  <h5>Figma</h5>
+                  <span>介面設計 / 互動原型</span>
+                </div>
+              </div>
+
+              <div class="software-card">
+                <div class="software-badge-icon sw-ps">Ps</div>
+                <div class="software-meta">
+                  <h5>Photoshop</h5>
+                  <span>數位繪圖 / 影像精修</span>
+                </div>
+              </div>
+
+              <div class="software-card">
+                <div class="software-badge-icon sw-ai">Ai</div>
+                <div class="software-meta">
+                  <h5>Illustrator</h5>
+                  <span>向量標誌 / 品牌視覺</span>
+                </div>
+              </div>
+
+              <div class="software-card">
+                <div class="software-badge-icon sw-pr">Pr</div>
+                <div class="software-meta">
+                  <h5>Premiere Pro</h5>
+                  <span>影音剪輯 / 音畫節奏調色</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">JOURNEY & MILESTONES</span>
+          <h2 class="section-title">設計歷程與里程碑</h2>
+          <p class="section-desc">踏實走過的每一步，皆轉化為對創意的深刻洞察與技術實力。</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+          <div class="feature-box" style="border-left: 3px solid var(--accent-purple);">
+            <small style="color: var(--accent-cyan); font-weight: 700; letter-spacing: 1px;">2026 — PRESENT</small>
+            <h4 style="margin-top: 8px;">獨立多媒體視覺設計師</h4>
+            <p>承接品牌動態形象、3D 概念視覺包裝與次世代應用程式介面體驗專案。</p>
+          </div>
+
+          <div class="feature-box" style="border-left: 3px solid var(--accent-cyan);">
+            <small style="color: var(--accent-cyan); font-weight: 700; letter-spacing: 1px;">2025</small>
+            <h4 style="margin-top: 8px;">數位新媒體藝術展 參展作品</h4>
+            <p>作品《NEURAL SYNAPSE》獲選數位視覺實驗展區，獲觀眾票選優選人氣獎。</p>
+          </div>
+
+          <div class="feature-box" style="border-left: 3px solid var(--accent-magenta);">
+            <small style="color: var(--accent-cyan); font-weight: 700; letter-spacing: 1px;">2024</small>
+            <h4 style="margin-top: 8px;">視覺傳達與數位多媒體進修</h4>
+            <p>深化電腦圖學、參數化建模與跨平台互動體驗設計研究。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">啟動下一個精彩專案</h2>
+          <p class="section-desc">無論是品牌重塑、3D 動態視覺或互動專案合作，歡迎隨時與我聯繫交流。</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-card">
+            <div>
+              <h3>藍心虹 Lan Xin-Hong</h3>
+              <p>
+                熱愛挑戰前沿視覺形式，隨時準備與充滿遠見的團隊、品牌與創作者攜手激盪新火花。期待您的訊息！
+              </p>
+
+              <div class="contact-links-list">
+                <a href="mailto:xinhong.lan.design@gmail.com" class="contact-item">
+                  <div class="contact-icon-bubble">✉</div>
+                  <div class="contact-item-text">
+                    <span>電子信箱 (EMAIL)</span>
+                    <strong>xinhong.lan.design@gmail.com</strong>
+                  </div>
+                </a>
+
+                <div class="contact-item">
+                  <div class="contact-icon-bubble">📍</div>
+                  <div class="contact-item-text">
+                    <span>目前常駐 (LOCATION)</span>
+                    <strong>台灣 · 台北市 / 遠距合作皆可</strong>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon-bubble">🎓</div>
+                  <div class="contact-item-text">
+                    <span>學生學號 / 班級代號</span>
+                    <strong>d13370607 · 多媒體視覺設計</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 12px; text-transform: uppercase;">社群與作品平台</div>
+              <div class="social-icons-row">
+                <a href="#hero" class="social-btn" title="Behance 作品集" aria-label="Behance">Be</a>
+                <a href="#hero" class="social-btn" title="Dribbble 視覺展示" aria-label="Dribbble">Dr</a>
+                <a href="#hero" class="social-btn" title="Instagram 創作日常" aria-label="Instagram">Ig</a>
+                <a href="#hero" class="social-btn" title="GitHub 程式碼" aria-label="GitHub">Gh</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact-form-card">
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="contactName" class="form-label">您的姓名 / 團隊名稱 *</label>
+                <input type="text" id="contactName" class="form-input" placeholder="例如：陳先生 / 林小姐 / 某某創意工作室" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail" class="form-label">聯絡 Email 信箱 *</label>
+                <input type="email" id="contactEmail" class="form-input" placeholder="name@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="contactService" class="form-label">感興趣的合作項目</label>
+                <select id="contactService" class="form-select">
+                  <option value="motion">3D 動態視覺製作 (Motion Graphics)</option>
+                  <option value="brand">品牌視覺識別系統 (Brand Identity)</option>
+                  <option value="uiux">UI/UX 互動介面設計</option>
+                  <option value="consult">多媒體藝術展演 / 跨界合作諮詢</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMsg" class="form-label">專案描述或諮詢內容 *</label>
+                <textarea id="contactMsg" class="form-textarea" placeholder="請簡述您的專案需求、預計時程或期望風格..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;" id="submitBtn">
+                <span>✦ 發送合作洽詢訊息</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Details Lightbox Modal -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="關閉彈出視窗">×</button>
+      <div class="modal-media-frame">
+        <img src="" alt="" id="modalImg">
+      </div>
+      <div class="modal-content-body">
+        <div class="modal-badge-row">
+          <span class="project-category-badge" id="modalBadge">3D & Motion</span>
+        </div>
+        <h3 class="modal-title" id="modalTitle">專案標題</h3>
+        <p class="modal-description" id="modalDesc">專案詳細說明與設計構想。</p>
+
+        <div class="modal-specs-grid">
+          <div class="modal-spec-item">
+            <span>合作客戶 / 類型</span>
+            <strong id="modalClient">-</strong>
+          </div>
+          <div class="modal-spec-item">
+            <span>扮演角色 (ROLE)</span>
+            <strong id="modalRole">-</strong>
+          </div>
+          <div class="modal-spec-item">
+            <span>使用工具與技術</span>
+            <strong id="modalTools">-</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Feedback -->
+  <div class="toast-notice" id="toastNotice">
+    <span id="toastIcon">✨</span>
+    <span id="toastText">訊息已成功送出！</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-copy">
+        © 2026 藍心虹 (Lan Xin-Hong). All Rights Reserved. 個人作品集 · 多媒體視覺設計師
+      </div>
+      <a href="#hero" class="back-to-top" id="backToTopBtn">
+        <span>回到頁面頂端</span>
+        <span>↑</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

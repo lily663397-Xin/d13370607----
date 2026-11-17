@@ -1,0 +1,140 @@
+# ==========================================
+# 作品集專案 .gitignore
+# ==========================================
+
+# ------------------------------------------
+# 1. 作業系統雜檔 (macOS / Windows)
+# ------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon\r\r
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ------------------------------------------
+# 2. 巨大影音媒體檔 (Video & Audio)
+# (作品集通常建議上傳至 YouTube/Vimeo/雲端後嵌入，避免 Git 儲存庫肥大)
+# ------------------------------------------
+# 影片格式
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.m4v
+*.webm
+*.prores
+
+# 高音質與音訊格式
+*.wav
+*.flac
+*.aif
+*.aiff
+*.mp3
+*.aac
+*.m4a
+
+# 剪輯與動態專案原始檔 (常含巨大快取)
+*.prproj
+*.aep
+*.c4d
+*.blend
+
+# ------------------------------------------
+# 3. 壓縮包與打包檔 (Archives)
+# ------------------------------------------
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+*.tgz
+*.dmg
+*.iso
+
+# ------------------------------------------
+# 4. 編輯器與開發環境 (IDEs / Editors)
+# ------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.cursor/
+
+# ------------------------------------------
+# 5. 日誌、暫存與環境敏感設定 (Logs & Temp)
+# ------------------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.bak
+
+# 敏感變數檔 (若未來加入後端或 API Key)
+.env
+.env.local
+.env.*.local
+
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+*.tgz
+*.dmg
+*.iso
+
+# ------------------------------------------
+# 4. 編輯器與開發環境 (IDEs / Editors)
+# ------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.cursor/
+
+# ------------------------------------------
+# 5. 日誌、暫存與環境敏感設定 (Logs & Temp)
+# ------------------------------------------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.bak
+
+# 敏感變數檔 (若未來加入後端或 API Key)
+.env
+.env.local
+.env.*.local
